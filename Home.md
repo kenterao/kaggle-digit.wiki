@@ -1,5 +1,7 @@
 # Header 1
 Test Paragraph
+
+Emphasize *this* and **that** and `myFunction`
 >
 Block Quotes
 >
@@ -19,3 +21,5 @@ Block Quotes
     os.getcwd()
 
 ### Header 3
+ [GitHub](https://github.com/)
+
